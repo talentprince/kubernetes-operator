@@ -24,14 +24,14 @@ import (
 // NOTE: json tags are required.  Any new fields you add must have json tags for the fields to be serialized.
 
 type AppSpec struct {
-    // Image to deploy
-    Image string `json:"image"`
-    // Number of replicas
-    Replicas *int32 `json:"replicas"`
+	// Image to deploy
+	Image string `json:"image"`
+	// Number of replicas
+	Replicas *int32 `json:"replicas"`
 }
 
 type AppStatus struct {
-    AvailableReplicas int32 `json:"availableReplicas"`
+	AvailableReplicas int32 `json:"availableReplicas"`
 }
 
 // +kubebuilder:object:root=true
