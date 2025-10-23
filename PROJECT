@@ -8,4 +8,14 @@ layout:
 - go.kubebuilder.io/v4
 projectName: k8s-operator
 repo: mydomain.com/my-operator
+resources:
+- api:
+    crdVersion: v1
+    namespaced: true
+  controller: true
+  domain: mydomain.com
+  group: apps
+  kind: App
+  path: mydomain.com/my-operator/api/v1alpha1
+  version: v1alpha1
 version: "3"
